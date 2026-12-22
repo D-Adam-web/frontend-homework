@@ -1,19 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    
-<script>
-  if (typeof Promise.withResolvers !== 'function') {
-    Promise.withResolvers = function () {
-      let resolve, reject;
-      const promise = new Promise(function (res, rej) {
-        resolve = res;
-        reject = rej;
-      });
-      return { promise, resolve, reject };
-    };
-  }
-</script>
 
 
     <meta charset="utf-8" />
